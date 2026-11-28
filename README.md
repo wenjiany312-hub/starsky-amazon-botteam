@@ -10,11 +10,11 @@
 
 | | 基础运营版 | 旗舰版 |
 |---|---|---|
-| 最新版本 | 1.0.0-rc.12（正式版） | 1.0.2（正式版） |
+| 最新版本 | 1.0.0-rc.13（正式版） | 1.0.3（正式版） |
 | 定位 | 11 角色团队出方案：选品、文案、图片、广告方案、上架资料包 | 基础运营版全部内容 + **本机广告终端**：接入你自己的店铺数据，日常运营、每日简报、审核后推送 |
 | 店铺数据 | 不接，没装广告终端也能用 | 读你自己的 Ads API / SP-API，或优麦云、领星；数据只在你自己电脑上 |
 | 授权 | 基础版授权码 | 旗舰版授权码（**一张码同时解锁团队和广告终端**；基础版授权码不能装旗舰包，反过来也不行） |
-| 发行页 | [v1.0.0-rc12](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.0-rc12) | [v1.0.2-flagship](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.2-flagship) |
+| 发行页 | [v1.0.0-rc13](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.0-rc13) | [v1.0.3-flagship](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.3-flagship) |
 
 买旗舰版即包含基础运营版的全部内容，用不用都可以。
 
@@ -22,22 +22,25 @@
 
 ## 下载
 
-### 旗舰版 1.0.2（推荐）
+### 旗舰版 1.0.3（推荐）
 
 一个安装包同时含 Grok Bot 和 OpenBot 的团队 + 本机广告终端，装哪个平台由授权码决定，按电脑系统选一个：
 
 | macOS | Windows |
 |---|---|
-| [Starsky-BotTeam-Flagship-1.0.2-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.2-flagship/Starsky-BotTeam-Flagship-1.0.2-macos.zip) | [Starsky-BotTeam-Flagship-1.0.2-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.2-flagship/Starsky-BotTeam-Flagship-1.0.2-windows.zip) |
+| [Starsky-BotTeam-Flagship-1.0.3-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.3-flagship/Starsky-BotTeam-Flagship-1.0.3-macos.zip) | [Starsky-BotTeam-Flagship-1.0.3-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.3-flagship/Starsky-BotTeam-Flagship-1.0.3-windows.zip) |
 
 装完团队后，安装器会**自动把「星空广告终端」装到你本机**，并在桌面生成三个图标：启动星空广告终端 / 星空每日经营简报 / 停止星空广告终端。双击启动，按接入向导接 ERP、店铺 API、维护成本表，然后就能看店铺数据和每日简报。
 
-### 基础运营版 1.0.0-rc.12
+### 基础运营版 1.0.0-rc.13
 
-| 平台 | macOS | Windows |
-|---|---|---|
-| Grok Bot | [Starsky-BotTeam-1.0.0-rc.12-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0-rc12/Starsky-BotTeam-1.0.0-rc.12-macos.zip) | [Starsky-BotTeam-1.0.0-rc.12-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0-rc12/Starsky-BotTeam-1.0.0-rc.12-windows.zip) |
-| OpenBot | [Starsky-BotTeam-1.0.0-rc.12-openbot-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0-rc12/Starsky-BotTeam-1.0.0-rc.12-openbot-macos.zip) | [Starsky-BotTeam-1.0.0-rc.12-openbot-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0-rc12/Starsky-BotTeam-1.0.0-rc.12-openbot-windows.zip) |
+本版与 rc12 的包结构不同：**一个安装器同时含 Grok Bot 和 OpenBot，不再需要下载 `-openbot-` 专用包**。按电脑系统选择：
+
+| macOS | Windows |
+|---|---|
+| [Starsky-BotTeam-1.0.0-rc.13-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0-rc13/Starsky-BotTeam-1.0.0-rc.13-macos.zip) | [Starsky-BotTeam-1.0.0-rc.13-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0-rc13/Starsky-BotTeam-1.0.0-rc.13-windows.zip) |
+
+安装时由安装器按授权选择 Grok Bot 或 OpenBot。本版修复 1688 详情页缓存串页：同一保存目录抓多个商品时，详情页不会误用上一个商品的缓存。
 
 不要下载 `Source code (zip)` / `Source code (tar.gz)`，它们不是安装器。校验值见各发行页的 `SHA256SUMS.txt`。
 
@@ -144,7 +147,7 @@
 
 ## 怎么申请授权
 
-1. 从上面的「下载」表下载安装器（基础运营版 Grok Bot 与 OpenBot 是不同的包；旗舰版一个包两个平台）
+1. 从上面的「下载」表按电脑系统下载安装器（基础运营版和旗舰版都是一个包支持两个平台）
 2. 解压后双击「申请授权」，记下显示的 **32 位本机申请码**
 3. 把「产品名（基础运营版 / 旗舰版）+ 平台（Grok Bot / OpenBot / StarSky）+ 申请码」发给作者
 4. 拿到授权码后，双击「安装与更新」，粘贴授权码
@@ -192,7 +195,7 @@
 OpenBot 版不生成上传包，由安装器把团队包直接写进你的电脑。
 
 **前提**
-- 基础运营版：下载 **OpenBot 专用安装包**（`…-openbot-macos.zip` / `…-openbot-windows.zip`），Grok 版安装包只含 Grok 的团队包，用它会提示没有 OpenBot 内容；旗舰版：下载旗舰安装包即可，两个平台都在里面
+- 基础运营版 1.0.0-rc.13 和旗舰版都是同一个安装包支持两个平台，按电脑系统下载即可；旧版 rc12 仍保留 OpenBot 专用包
 - 先装好 OpenBot（[nightly-labs/openbot releases](https://github.com/nightly-labs/openbot/releases)，MagPie 可选，用来给每个助手单独配模型）
 - 授权码要开通 OpenBot 平台：联系作者，用同一个授权编号重签一张码，到期日不变。老码只有 Grok Bot，安装时选 OpenBot 会被拒绝
 
@@ -220,17 +223,16 @@ OpenBot 版不生成上传包，由安装器把团队包直接写进你的电脑
 **Grok Bot**：运行「检查新版」→ 下载新版本 → 生成新的上传包 zip → 发给 Grok Bot 里的运营总监，贴下面这段口令（附件就是新上传包）：
 
 ```
-团队包升级到 1.0.0-rc.12（新增「选品证据方法」）。附件是用「检查新版」或「安装与更新」生成的 rc12 上传包。按升级模式做：不删除任何 Bot、台账、产品文件和已有设置，每步一句进度，中间不用问我。kit 里的文件一律不改。
+团队包升级到 1.0.0-rc.13（修复 1688 详情页缓存串页；本版安装器同时支持 Grok Bot 和 OpenBot）。附件是用「检查新版」或「安装与更新」生成的 rc13 上传包。按升级模式做：不删除任何 Bot、台账、产品文件和已有设置，每步一句进度，中间不用问我。kit 里的文件一律不改。
 1. 解压附件到 /workspace/amazon-ops/，原 kit 改名为 kit_<当前版本号>_备份（看现在 kit/team.yaml 里的版本），新文件夹改名为 kit，跑 CHECKSUMS 校验，必须全部通过
 2. /workspace/amazon-ops/config/ 里的运行设置都不动
-3. 安装新的共享技能 amazon-selection-squad-method：全文安装，内容照 kit/skills/amazon-selection-squad-method/SKILL.md；已有同名的读回比对，以 kit 里的为准
-4. 把 11 个 Bot 的系统提示词全部重新发一遍（kit/agents/<id>.md「系统提示词」全文，包括你自己），前面加「这是你更新后的长期工作说明，替换之前的版本」
-5. 重跑 bash /workspace/amazon-ops/kit/mcp/local/install_grokbot.sh（已装的不会重装），报一下 4 个本地 MCP 和已接的第三方 MCP 各自通不通；**只看连没连上，不要为了测试去调用卖家精灵等按次扣费的数据工具**
-6. 验证：①选品侦察员说出五维打分里权重最高的是哪一维、对标池的门槛；②质检官说出它上架前多查的是什么；③逐个问 11 个 Bot 长期工作说明末尾的版本标记，应全部是 1.0.0-rc.12，授权编号和升级前一致
-7. 交升级回执（每个 Bot 的版本号逐个列出）
+3. 把 11 个 Bot 的系统提示词全部重新发一遍（kit/agents/<id>.md「系统提示词」全文，包括你自己），前面加「这是你更新后的长期工作说明，替换之前的版本」
+4. 重跑 bash /workspace/amazon-ops/kit/mcp/local/install_grokbot.sh（已装的不会重装），报一下 4 个本地 MCP 和已接的第三方 MCP 各自通不通；**只看连没连上，不要为了测试去调用卖家精灵等按次扣费的数据工具**
+5. 验证：①逐个问 11 个 Bot 长期工作说明末尾的版本标记，应全部是 1.0.0-rc.13，授权编号和升级前相同；②让选品侦察员说明同一目录连续抓两个 1688 offer 时怎样确认详情页属于当前商品，并指出缓存元数据里的 offer_id 和 detailUrl
+6. 交升级回执（每个 Bot 的版本号逐个列出）
 ```
 
-**OpenBot**：运行「安装与更新」选 OpenBot → 旧 kit 自动备份、`work/` 不动 → 按 `kit/docs/升级说明.md` 让运营总监对齐助手。
+**OpenBot**：基础版 rc13 的运行「检查新版」或「安装与更新」并选 OpenBot；旗舰版运行「检查新版」即可。旧 kit 自动备份、`work/` 不动，再按 `kit/docs/升级说明.md` 让运营总监对齐助手。
 
 **不想用口令**：运行「安装与更新」下载新版安装包，上传包照样能生成；升级时不要删除任何助手、台账和产品文件。
 

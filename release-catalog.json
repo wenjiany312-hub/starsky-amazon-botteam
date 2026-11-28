@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "product": "starsky-botteam",
+  "tier": "basic",
+  "latest_preview": "1.0.0-rc.13",
+  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.0-rc13",
+  "platforms": {
+    "macos": {
+      "file": "Starsky-BotTeam-1.0.0-rc.13-macos.zip",
+      "sha256": "c38dd04b958ba4115ea4afd7f17b0ea5abd2cedb6e0aff3bf62f9a080756c10f",
+      "bytes": 8650203
+    },
+    "windows": {
+      "file": "Starsky-BotTeam-1.0.0-rc.13-windows.zip",
+      "sha256": "d73296e53fa81c7e4af4682161f87f6d96e9cb0c59d594641ddba36104e3ca76",
+      "bytes": 8652648
+    }
+  },
+  "member_feed": {
+    "protocol": 1,
+    "branch": "botteam/member-updates"
+  }
+}
