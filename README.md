@@ -10,11 +10,11 @@
 
 | | 基础运营版 | 旗舰版（推荐） |
 |---|---|---|
-| 最新版本 | **1.0.0-rc.14**（正式版） | **1.0.7**（正式版） |
+| 最新版本 | **1.0.0-rc.14**（正式版） | **1.0.8**（正式版） |
 | 定位 | 11 角色团队出方案：选品、文案、图片、广告方案、上架资料包 | 基础运营版全部内容 + **本机 `Starsky Max` 旗舰运营终端**：接入你自己的店铺数据，S6 运营中台、S7 备货物流、每日简报、审核后推送 |
 | 店铺数据 | 不接，没装运营终端也能跑选品与内容策划 | 读你自己的 Ads API / SP-API，或领星 / 优麦云 / 赛狐；数据只在你自己电脑上 |
 | 授权 | 基础版授权码（`SKYBT1.`） | 旗舰版授权码（**一张码同时解锁团队和运营终端**；两档授权码不混用） |
-| 发行页 | [v1.0.0-rc14](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.0-rc14) | [v1.0.7-flagship](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.7-flagship) |
+| 发行页 | [v1.0.0-rc14](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.0-rc14) | [v1.0.8-flagship](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.8-flagship) |
 
 买旗舰版即包含基础运营版的全部内容，按需要启用本机终端即可。
 
@@ -22,15 +22,15 @@
 
 ## 下载与安装包内容
 
-### 旗舰版 1.0.7（推荐）
+### 旗舰版 1.0.8（推荐）
 
 一个安装包同时包含 OpenBot 与 Grok 云端工作区双适配团队 + 最新本机旗舰运营终端（引擎 `0.2.0-alpha.58`），按电脑系统选一个：
 
 | macOS | Windows |
 |---|---|
-| [Starsky-BotTeam-Flagship-1.0.7-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.7-flagship/Starsky-BotTeam-Flagship-1.0.7-macos.zip) | [Starsky-BotTeam-Flagship-1.0.7-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.7-flagship/Starsky-BotTeam-Flagship-1.0.7-windows.zip) |
+| [Starsky-BotTeam-Flagship-1.0.8-macos.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.8-flagship/Starsky-BotTeam-Flagship-1.0.8-macos.zip) | [Starsky-BotTeam-Flagship-1.0.8-windows.zip](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.8-flagship/Starsky-BotTeam-Flagship-1.0.8-windows.zip) |
 
-装完团队后，安装器会**自动把「星空 AI 智能运营调控终端」装到你本机**，桌面统一为 **`Starsky Max`** 入口（已装星空亚马逊 Agent 旗舰版的电脑共用同一个图标和 `~/星空运营中台` 数据目录；旧版三个终端图标自动清理）。双击 `Starsky Max` 按接入向导连接 ERP / 店铺 API / 维护成本表，即可使用 S6 产品运营中台（`9788`）与 S7 备货物流，查看店铺数据与每日经营简报。本版同步 Agent 3.2.4 旗舰终端及共享 S1–S5 技能层更新（每日选品雷达、电商视觉策划、S7 备货物流等），已售 1.0.4 / 1.0.5 / 1.0.6 授权码可继续升级使用；1.0.7 起本机数据目录统一为 `~/星空运营中台`，旧版 `~/星空广告数据` 会自动迁移。 1.0.6 起支持在 OpenBot 里让运营总监一句话打开 Starsky Max（系统默认浏览器），并随包附带 `starsky-max-bridge` 只读桥 MCP 供 Antigravity / Codex / Claude Desktop 等本机宿主读取状态、只读导出与打开页面（不含任何写入或确认推送）。
+装完团队后，安装器会**自动把「星空 AI 智能运营调控终端」装到你本机**，桌面统一为 **`Starsky Max`** 入口（已装星空亚马逊 Agent 旗舰版的电脑共用同一个图标和 `~/星空运营中台` 数据目录；旧版三个终端图标自动清理）。双击 `Starsky Max` 按接入向导连接 ERP / 店铺 API / 维护成本表，即可使用 S6 产品运营中台（`9788`）与 S7 备货物流，查看店铺数据与每日经营简报。本版同步 Agent 3.2.4 旗舰终端及共享 S1–S5 技能层更新（每日选品雷达、电商视觉策划、S7 备货物流等），已售 1.0.4 / 1.0.5 / 1.0.6 / 1.0.7 授权码可继续升级使用；本机数据目录统一为 `~/星空运营中台`，旧版 `~/星空广告数据` 会自动迁移；1.0.8 支持安装时指定项目工作区 `work` 目录、运营总监按项目指定产物目录，并修复 Windows 迁移被日志占用的问题。 1.0.6 起支持在 OpenBot 里让运营总监一句话打开 Starsky Max（系统默认浏览器），并随包附带 `starsky-max-bridge` 只读桥 MCP 供 Antigravity / Codex / Claude Desktop 等本机宿主读取状态、只读导出与打开页面（不含任何写入或确认推送）。
 
 ### 基础运营版 1.0.0-rc.14
 
