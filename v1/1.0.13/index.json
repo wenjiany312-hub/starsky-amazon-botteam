@@ -1,0 +1,11 @@
+{
+  "bytes": 18596,
+  "file": "grants.zip",
+  "generated_at": "2026-12-30T00:06:19.732706+00:00",
+  "key_id": "9d8c36651fd4d77745107706857a565b",
+  "payload_sha256": "1585da5124232d2ac98f558956b1a33b61b4daa155d12a2b773a250492561dac",
+  "product": "starsky-botteam",
+  "schema": 1,
+  "sha256": "191778b93377a59279fee4fabbf7548fe28306298c2e7a5f06f59a3fbed0b731",
+  "version": "1.0.13"
+}
