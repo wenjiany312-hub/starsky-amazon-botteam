@@ -1,21 +1,21 @@
 {
   "edition_id": "botteam-max",
   "track": "stable",
-  "summary": "Botteam Max 1.0.12 \u65d7\u8230\u6b63\u5f0f\u7248\uff1a16 \u9879\u5168\u91cf\u56de\u5f52\u4fee\u590d\u95ed\u73af\u3001\u5168\u9762\u79fb\u9664\u65e7\u7248 18999 \u8c03\u63a7\u7ec8\u7aef\u6b8b\u7559\u5e76\u8fc1\u79fb\u6307\u5357\u81f3 19788/guide\u3001\u5347\u7ea7 OpenBot 0.96.9 \u4e0e 1688_scraper v1.1.2 \u590d\u7528\u4fdd\u62a4\u3001\u53d6\u6d88\u9884\u89c8\u7248\u6536\u53e3\u81f3\u53cc\u6b63\u5f0f\u6863\u4f4d\u3002",
+  "summary": "",
   "product": "starsky-botteam",
   "tier": "flagship",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "prerelease": false,
   "platforms": {
     "macos": {
-      "file": "Starsky-BotTeam-Flagship-1.0.12-macos.zip",
-      "sha256": "98de080292ebf4851cd139463da2c1f4789a704f16bfaf1d0cfab92757629042",
-      "bytes": 20794173
+      "file": "Starsky-BotTeam-Flagship-1.0.13-macos.zip",
+      "sha256": "4a0ff16ba18fcae447b9b1f97718c4ffa43940506c06c5ab257bb89802a4009f",
+      "bytes": 20715736
     },
     "windows": {
-      "file": "Starsky-BotTeam-Flagship-1.0.12-windows.zip",
-      "sha256": "185de085f28b6f136dbc1bf288d39f9c1d13b3b7c84f0f119bdc3e8604f57bb2",
-      "bytes": 20796620
+      "file": "Starsky-BotTeam-Flagship-1.0.13-windows.zip",
+      "sha256": "3d30c10428ee3ae6845ed7d1de10c569371ebf52f490e4c90c45468af0f7f477",
+      "bytes": 20718182
     }
   },
   "member_feed": {
@@ -24,8 +24,8 @@
   },
   "authorization_binding": {
     "product": "starsky-botteam",
-    "version": "1.0.12",
-    "key_id": "ec5881d3a4ead8be46a2fb3ad32e57cf",
-    "payload_sha256": "a2f76b57116d3ed4a3f20ad758066afa0b490f3f7092eba1e4fa0ea7201fdd46"
+    "version": "1.0.13",
+    "key_id": "9d8c36651fd4d77745107706857a565b",
+    "payload_sha256": "1585da5124232d2ac98f558956b1a33b61b4daa155d12a2b773a250492561dac"
   }
 }

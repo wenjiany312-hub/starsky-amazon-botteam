@@ -10,8 +10,8 @@
 
 | 正式版发行页 | 包含内容 | 下载安装包 |
 |---|---|---|
-| [基础运营版 1.0.0（正式版）](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.0) | 11 岗 AI 运营团队，分工做选品、风控、货源与利润测算、文案、视觉、质检、上架资料、广告方案和复盘（内置 OpenBot 0.96.9 搭建基线与 1688_scraper v1.1.2 复用保护） | [Windows ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0/Starsky-BotTeam-1.0.0-windows.zip) · [macOS ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.0/Starsky-BotTeam-1.0.0-macos.zip) |
-| [旗舰版 1.0.12（Botteam Max 正式版）](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.12-flagship) | 11 岗 AI 运营团队 + 本机独立 **Botteam Max 旗舰经营中台（19788）**，支持经营总览看板、团队协作室与交接单流转、成本表双源校对、每日简报、备货物流（S7）、待审核推送台及设置页一键更新 | [Windows ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.12-flagship/Starsky-BotTeam-Flagship-1.0.12-windows.zip) · [macOS ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.12-flagship/Starsky-BotTeam-Flagship-1.0.12-macos.zip) |
+| [基础运营版 1.0.1（正式版）](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.1) | 11 岗 AI 运营团队，分工做选品、风控、货源与利润测算、文案、视觉、质检、上架资料、广告方案和复盘（内置 OpenBot 0.96.9 搭建基线与 1688_scraper v1.1.2 复用保护） | [Windows ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.1/Starsky-BotTeam-1.0.1-windows.zip) · [macOS ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.1/Starsky-BotTeam-1.0.1-macos.zip) |
+| [旗舰版 1.0.13（Botteam Max 正式版）](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/tag/v1.0.13-flagship) | 11 岗 AI 运营团队 + 本机独立 **Botteam Max 旗舰经营中台（19788）**，支持经营总览看板、团队协作室与交接单流转、成本表双源校对、每日简报、备货物流（S7）、待审核推送台及设置页一键更新 | [Windows ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.13-flagship/Starsky-BotTeam-Flagship-1.0.13-windows.zip) · [macOS ZIP](https://github.com/wenjiany312-hub/starsky-amazon-botteam/releases/download/v1.0.13-flagship/Starsky-BotTeam-Flagship-1.0.13-macos.zip) |
 
 旗舰版已含完整 11 岗团队，无需另购或另装基础运营版。两档授权码不能混用，均不包含其他产品的授权。
 
